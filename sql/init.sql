@@ -13,7 +13,8 @@
 
  Date: 12/12/2026 17:56:37
 */
-
+CREATE DATABASE IF NOT EXISTS `contesthub` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+USE `contesthub`;
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
 
