@@ -1,0 +1,39 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306
+    username: username
+    password: password
+
+mybatis-plus:
+  # Mapper XML 文件位置
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+  # 实体类所在包，需要换成你自己的包名
+  type-aliases-package: org.example.contesthub.entity
+
+  configuration:
+    # 自动把数据库的 user_name 转换成 Java 的 userName
+    map-underscore-to-camel-case: true
+
+    # 在控制台打印执行的 SQL，开发阶段使用
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+  global-config:
+    db-config:
+      # 数据库主键自增
+      id-type: auto
+
+      # 逻辑删除字段
+      logic-delete-field: delFlag
+
+      # 1 表示已删除
+      logic-delete-value: 1
+
+      # 0 表示未删除
+      logic-not-delete-value: 0

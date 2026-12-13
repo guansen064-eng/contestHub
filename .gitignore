@@ -1,7 +1,21 @@
+# Maven / Java 构建产物
 target/
+*.class
+*.jar
+*.war
+
+# IDEA 配置
 .idea/
 *.iml
+*.iws
+*.ipr
+
+# 日志与系统临时文件
 *.log
-*.class
+.DS_Store
+Thumbs.db
+
+# 本地敏感配置（数据库/Redis 密码等）
 .env
 application-local.yml
+application-dev.yml
